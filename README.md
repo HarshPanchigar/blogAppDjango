@@ -1,5 +1,5 @@
 
-# PublishHub
+# <img src="static/images/favicon.svg" width="36" height="36" alt="ContentForge Logo" /> ContentForge
 
 **Role-Based Content Management System (CMS)**
 
@@ -15,7 +15,7 @@ A multi-user blogging and content publishing platform built with Django, designe
 
 ## <img src="https://api.iconify.design/lucide/book-open.svg?color=%237d8590" width="22" height="22" alt="" /> Overview
 
-PublishHub is a role-based content management system that combines a public-facing blogging platform with a centralized management dashboard.
+ContentForge is a role-based content management system that combines a public-facing blogging platform with a centralized management dashboard.
 
 The platform enables administrators, managers, and editors to create, organize, and publish content while maintaining controlled access through Django's authentication and authorization system.
 
@@ -27,7 +27,7 @@ The platform enables administrators, managers, and editors to create, organize, 
 - **Authentication & Authorization** — Secure user registration, login, and access management.
 - **Content Discovery** — Featured articles, category-based filtering, and keyword search.
 - **Comment System** — Article discussions for authenticated users.
-- **Responsive Interface** — Accessible and responsive layouts built with Bootstrap.
+- **Responsive Interface** — Responsive layouts built with Bootstrap.
 
 ## <img src="https://api.iconify.design/lucide/shield-check.svg?color=%237d8590" width="22" height="22" alt="" /> Roles and Permissions
 
@@ -112,16 +112,9 @@ Start the development server:
 python manage.py runserver
 ```
 
-<!-- ### Application URLs
-
-| Service | URL |
-| :--- | :--- |
-| Website | http://127.0.0.1:8000/ |
-| Admin Panel | http://127.0.0.1:8000/admin/ | -->
-
 ## <img src="https://api.iconify.design/lucide/activity.svg?color=%237d8590" width="22" height="22" alt="" /> Project Status
 
-PublishHub is currently under active development. The documented features represent the intended project scope.
+ContentForge is currently under active development. The documented features represent the intended project scope.
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%237d8590" width="22" height="22" alt="" /> Maintainer
 
